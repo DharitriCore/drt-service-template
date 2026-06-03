@@ -1,0 +1,29 @@
+name: Security Report
+description: Security-related issue
+title: "[SECURITY] "
+labels:
+
+security
+
+body:
+
+type: markdown
+attributes:
+value: |
+Do not publish sensitive vulnerability details publicly.
+type: textarea
+id: summary
+attributes:
+label: Security Issue Summary
+validations:
+required: true
+type: textarea
+id: impact
+attributes:
+label: Impact
+validations:
+required: true
+type: textarea
+id: mitigation
+attributes:
+label: Suggested Mitigation

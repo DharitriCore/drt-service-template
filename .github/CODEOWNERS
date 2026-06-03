@@ -1,0 +1,25 @@
+# Default ownership
+
+* @DharitriCore/core-maintainers
+
+# GitHub workflows and repository governance
+
+.github/* @DharitriCore/security
+.github/workflows/* @DharitriCore/security
+
+# Configuration
+
+*.yml @DharitriCore/security
+*.yaml @DharitriCore/security
+*.json @DharitriCore/core-maintainers
+*.toml @DharitriCore/core-maintainers
+
+# Deployment
+
+Dockerfile @DharitriCore/devops
+docker-compose*.yml @DharitriCore/devops
+
+# Documentation
+
+README.md @DharitriCore/core-maintainers
+SECURITY.md @DharitriCore/security
